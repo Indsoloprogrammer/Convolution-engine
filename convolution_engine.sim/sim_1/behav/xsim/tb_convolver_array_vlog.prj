@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../convolution_engine.srcs/sources_1/new/conv_lane.v" \
+"../../../../convolution_engine.srcs/sources_1/new/convolver_array.v" \
+"../../../../convolution_engine.srcs/sources_1/new/line_buffer_packed.v" \
+"../../../../convolution_engine.srcs/sources_1/new/pe_dsp48e2.v" \
+"../../../../convolution_engine.srcs/sim_1/new/tb_convolver_array.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

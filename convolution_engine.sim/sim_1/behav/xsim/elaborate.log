@@ -1,0 +1,23 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_convolver_array_behav xil_defaultlib.tb_convolver_array xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.line_buffer_packed(ADDR_W=10)
+Compiling module unisims_ver.DSP48E2(ADREG=0,ALUMODEREG=0,BRE...
+Compiling module xil_defaultlib.pe_dsp48e2_default
+Compiling module unisims_ver.DSP48E2(ACASCREG=2,ADREG=0,ALUMO...
+Compiling module xil_defaultlib.pe_dsp48e2(AREG=2,B_INPUT="CASCA...
+Compiling module unisims_ver.DSP48E2(ADREG=0,ALUMODEREG=0,BRE...
+Compiling module xil_defaultlib.pe_dsp48e2(B_INPUT="CASCADE")
+Compiling module xil_defaultlib.conv_lane_default
+Compiling module xil_defaultlib.convolver_array(M=5,W_PAR=4)
+Compiling module xil_defaultlib.tb_convolver_array
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_convolver_array_behav

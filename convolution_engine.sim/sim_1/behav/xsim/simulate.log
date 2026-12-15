@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+PASS COMPLETE (SIZE=4, acc=0, relu=0, swap=1, stall=0, bg_ld=0): 16/16 outputs, 0 errors
+[270000] B1 free (w_swap_done) -> loading next pass weights in background!
+[304000] Background B1 weight load finished while streaming!
+PASS COMPLETE (SIZE=14, acc=0, relu=0, swap=1, stall=1, bg_ld=1): 196/196 outputs, 0 errors
+PASS COMPLETE (SIZE=7, acc=1, relu=1, swap=1, stall=1, bg_ld=0): 49/49 outputs, 0 errors
+PASS COMPLETE (SIZE=4, acc=1, relu=0, swap=0, stall=0, bg_ld=0): 16/16 outputs, 0 errors
+=== ALL 4 TESTS PASSED BIT-EXACT (0 ERRORS) ===
+$finish called at time : 911725 ps : File "C:/Users/gpkee/Documents/convolution_engine/convolution_engine/convolution_engine.srcs/sim_1/new/tb_convolver_array.v" Line 295
