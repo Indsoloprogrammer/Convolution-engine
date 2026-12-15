@@ -6,7 +6,6 @@
 It uses one shared line buffer, M nine-DSP compute lanes chained through dedicated PCOUT→PCIN cascades,
 and a stall-safe control scheme that keeps every DSP clock-enable on a registered, low-fanout net.
 
-> Companion paper: *"A 600+ MHz, O(1)-BRAM Multi-Filter 3×3 Convolution Engine Using Hard DSP48E2 Cascades and Grouped Pipelining"* — G. P. Keerthivarman. (arXiv / journal link: _TBD_)
 
 ---
 
@@ -122,18 +121,6 @@ and `valid`, `done`, `psum_rd_en`. Check the port list in `convolver_array.v` fo
 
 Zero padding is implicit, so output size equals input size (`SIZE × SIZE`).
 
-## Repository layout
-
-```
-rtl/        convolver_array.v  conv_lane.v  line_buffer.v  pe.v
-tb/         testbenches and golden-model reference vectors
-scripts/    Vivado implementation scripts
-constraints/ clock constraint (1.650 ns)
-results/    reports behind the tables above
-docs/       figures and notes
-```
-
-_Adjust to match the actual tree._
 
 ## Quick start
 
