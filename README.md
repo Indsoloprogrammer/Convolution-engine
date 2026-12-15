@@ -124,13 +124,12 @@ Zero padding is implicit, so output size equals input size (`SIZE × SIZE`).
 
 ## Quick start
 
-**Simulation (Vivado XSim).** Add `rtl/*.v` and the testbench from `tb/`, set the top to the testbench, and run. The testbench
+**Simulation (Vivado XSim).** Add the files from `convolution_engine.srcs/*.v` and the testbench from `convolution_engine.sim/` to your project, set the top to the testbench, and run. The testbench
 compares every output against the software golden reference.
 
 **Implementation.** Example out-of-context flow (adapt paths and generics):
 
 ```tcl
-read_verilog [glob rtl/*.v]
 synth_design -top convolver_array -part xczu7ev-ffvc1156-2-e \
     -mode out_of_context -generic M=32 -generic SIZE=224
 create_clock -name clk -period 1.650 [get_ports clk]
